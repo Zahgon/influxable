@@ -9,32 +9,29 @@ class Influxable:
         self.connection = Connection(*args, **kwargs)
 
     def create_connection(self, *args, **kwargs):
-        return Connection.create_connection(*args, **kwargs)
+        pass
 
     def ping(self, *args, **kwargs):
-        request = self.connection.request
-        return InfluxDBApi.ping(request, *args, **kwargs)
+        pass
 
     def execute_query(self, *args, **kwargs):
-        request = self.connection.request
-        return InfluxDBApi.execute_query(request, *args, **kwargs)
+        pass
 
     def write_points(self, *args, **kwargs):
-        request = self.connection.request
-        return InfluxDBApi.write_points(request, *args, **kwargs)
+        pass
 
     @property
     def base_url(self):
-        return self.connection.base_url
+        pass
 
     @property
     def database_name(self):
-        return self.connection.database_name
+        pass
 
     @property
     def full_database_name(self):
-        return self.connection.full_database_name
+        pass
 
     @property
     def policy_name(self):
-        return self.connection.policy_name
+        pass

@@ -20,13 +20,11 @@ class InfluxDBRequest(requests.Session):
 
     @raise_if_error
     def request(self, method, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().request(method, url=full_url, **kwargs)
+        pass
 
     @raise_if_error
     def head(self, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().head(full_url, **kwargs)
+        pass
 
     @raise_if_error
     def get(self, url, **kwargs):
@@ -35,20 +33,16 @@ class InfluxDBRequest(requests.Session):
 
     @raise_if_error
     def post(self, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().post(full_url, **kwargs)
+        pass
 
     @raise_if_error
     def put(self, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().put(full_url, **kwargs)
+        pass
 
     @raise_if_error
     def patch(self, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().patch(full_url, **kwargs)
+        pass
 
     @raise_if_error
     def delete(self, url, **kwargs):
-        full_url = urljoin(self.base_url, url)
-        return super().delete(full_url, **kwargs)
+        pass

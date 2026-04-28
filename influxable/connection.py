@@ -30,16 +30,15 @@ class Connection:
 
     @staticmethod
     def create(base_url, database_name, user='', password=''):
-        return Connection(base_url, database_name, user, password)
+        pass
 
     def check_if_connection_reached(self):
-        query = 'SHOW DATABASES'
-        InfluxDBApi.execute_query(self.request, query)
+        pass
 
     @property
     def policy_name(self):
-        return 'autogen'
+        pass
 
     @property
     def full_database_name(self):
-        return '"{}"."{}"'.format(self.database_name, self.policy_name)
+        pass

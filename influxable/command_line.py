@@ -42,7 +42,7 @@ def auto_generate(*args, **kwargs):
     """
     This command will automatically generate measurement classes.
     """
-    AutoGenerateMeasurement.run(*args, **kwargs)
+    pass
 
 
 @main.command(name='populate')
@@ -111,4 +111,4 @@ def populate(*args, **kwargs):
     """
     This command will exectute the populate command.
     """
-    Populate.run(*args, **kwargs)
+    pass

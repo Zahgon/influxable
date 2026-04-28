@@ -4,36 +4,19 @@ class InfluxDBResponse:
 
     @property
     def raw(self):
-        return self._raw_json
+        pass
 
     @property
     def main_serie(self):
-        series = self.series
-        if len(series):
-            return series[0]
-        return None
+        pass
 
     @property
     def series(self):
-        if 'results' in self.raw:
-            results = self.raw['results']
-            if len(results):
-                result = results[0]
-                if 'series' in result:
-                    return [InfluxDBSerieResponse(s) for s in result['series']]
-        return []
+        pass
 
     @property
     def error(self):
-        main_level_error = self.raw.get('error', None)
-        if main_level_error:
-            return main_level_error
-        if 'results' in self.raw:
-            results = self.raw['results']
-            if len(results):
-                result = results[0]
-                if 'error' in result:
-                    return result.get('error', None)
+        pass
 
     def raise_if_error(self):
         if self.error:
@@ -47,19 +30,19 @@ class InfluxDBSerieResponse:
 
     @property
     def raw(self):
-        return self._raw_json_serie
+        pass
 
     @property
     def columns(self):
-        return self._raw_json_serie["columns"]
+        pass
 
     @property
     def name(self):
-        return self._raw_json_serie.get("name", "default")
+        pass
 
     @property
     def values(self):
-        return self._raw_json_serie.get("values", None)
+        pass
 
 
 class InfluxDBErrorResponse:
@@ -68,8 +51,8 @@ class InfluxDBErrorResponse:
 
     @property
     def raw(self):
-        return self._raw_json
+        pass
 
     @property
     def error(self):
-        return self.raw['error']
+        pass
